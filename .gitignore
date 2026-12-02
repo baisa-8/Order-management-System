@@ -1,0 +1,25 @@
+# Build output
+target/
+*.jar
+!.mvn/wrapper/maven-wrapper.jar
+
+# Environment and local config
+.env
+.env.*
+!.env.example
+*.local.properties
+
+# Logs and runtime exports
+logs/
+*.log
+exports/
+
+# IDE and OS files
+.idea/
+*.iml
+.vscode/
+.settings/
+.classpath
+.project
+.DS_Store
+Thumbs.db
